@@ -66,7 +66,7 @@ export default function Home() {
         </section>
 
         {/* About Section */}
-        <section id="about" className="py-24 overflow-hidden relative">
+        <section id="about" className="py-24 overflow-hidden relative scroll-mt-24">
           <div className="container mx-auto px-6">
             <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
               <motion.div 
@@ -130,7 +130,7 @@ export default function Home() {
         </section>
 
         {/* Services Section */}
-        <section id="services" className="py-24 bg-slate-50 dark:bg-slate-900 overflow-hidden">
+        <section id="services" className="py-24 bg-slate-50 dark:bg-slate-900 overflow-hidden scroll-mt-24">
           <div className="container mx-auto px-6">
             <motion.div className="text-center space-y-4 mb-16" {...fadeUp}>
               <h2 className="text-3xl md:text-4xl font-bold text-navy dark:text-white">الحالات التي نعالجها</h2>
@@ -165,7 +165,7 @@ export default function Home() {
         </section>
 
         {/* Locations Section */}
-        <section id="locations" className="py-24 overflow-hidden">
+        <section id="locations" className="py-24 overflow-hidden scroll-mt-24">
           <div className="container mx-auto px-6">
              <motion.div className="text-center space-y-4 mb-16" {...fadeUp}>
               <h2 className="text-3xl md:text-4xl font-bold text-navy dark:text-white">عياداتنا وأوقات العمل</h2>
@@ -229,7 +229,7 @@ export default function Home() {
         </section>
 
         {/* Contact & Booking Section */}
-        <section id="booking" className="py-24 bg-slate-50 dark:bg-slate-900 overflow-hidden">
+        <section id="booking" className="py-24 bg-slate-50 dark:bg-slate-900 overflow-hidden scroll-mt-24">
           <div className="container mx-auto px-6 max-w-5xl">
             <motion.div 
               className="bg-white dark:bg-slate-800 rounded-[2.5rem] shadow-2xl overflow-hidden flex flex-col md:flex-row"
